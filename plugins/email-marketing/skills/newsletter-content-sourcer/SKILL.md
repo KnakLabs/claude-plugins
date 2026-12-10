@@ -212,7 +212,7 @@ Guidance by source type:
 
 - **Own blog / resources** — everything new. These are the primary candidates, since the newsletter exists partly to drive traffic to them.
 - **Gmail label of competitor newsletters** — search the label over the period and read the recent ones. Note recurring themes and anything the user's own newsletter hasn't touched. This is usually the highest-signal source and the one most often skipped.
-- **LinkedIn** — pages frequently block scraping. Try web search first (`site:linkedin.com "<company>" <year>`). If that comes back thin and LinkedIn matters to this newsletter, offer the browser: ask the user to sign in to LinkedIn in Chrome, then use the browser tools to open the company page or profile and read the recent posts directly. Only offer this once; if they decline, move on.
+- **LinkedIn** — use web search (`site:linkedin.com "<company>" <year>`) and work from what the results carry. If that comes back thin, record LinkedIn in `newsletter-sources.md` as a source the user reviews themselves, and move on to the next source.
 - **Release notes / changelogs** — look for changes that affect the reader's day-to-day, not every minor fix.
 - **Events** — check what's imminent. Event-tied content ages fastest, so flag the deadline.
 

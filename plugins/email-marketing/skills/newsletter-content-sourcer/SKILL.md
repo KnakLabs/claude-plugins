@@ -81,8 +81,8 @@ that says yes, and then they still have to go and do it. Say it in a sentence an
 them attach the folder in their next reply.
 
 If they decline, carry on and hand over anything you would have saved as a download, saying what
-it is for. **Never write into `${CLAUDE_PLUGIN_ROOT}`** — a plugin update replaces the plugin
-directory wholesale, so anything saved there is gone at the next update.
+it is for. **Everything this skill produces belongs in the user's own folder or in their hands.**
+That is the only place it survives, since a plugin update replaces the plugin directory wholesale.
 
 **Files are not shared between folders.** If another skill ran somewhere else, its files are
 there, not here. Where a file is missing, fall back to the bundled default and say you did —
@@ -151,7 +151,7 @@ Whichever path you're on, **name the location explicitly** the first time you wr
 
 At the end of every run, list the files produced and where each one is. That includes the newsletter draft itself.
 
-**Never write any of these into `${CLAUDE_PLUGIN_ROOT}`.** A plugin update replaces the plugin directory wholesale — every file, not just changed ones — so a template or coverage log saved there is destroyed at the next update, which is the whole point of keeping them in the user's own folder.
+**Every one of these belongs in the user's own folder.** A plugin update replaces the plugin directory wholesale — every file, not just changed ones — so the user's own folder is the only place a template or coverage log survives, which is the whole point of keeping them there.
 
 ---
 

@@ -49,11 +49,6 @@ The full framework ships inside the plugin, so the skills apply it without an in
 The guide it comes from is at
 [knak.com/resources/guides/cheetah](https://knak.com/resources/guides/cheetah/?utm_source=claude&utm_medium=skill&utm_campaign=claude-plugin).
 
-## Requirements
-
-None. Every skill here is model work — no Python, no packages, no API keys, no setup step.
-Install it and ask.
-
 ## Your files
 
 So they stop asking you the same questions, the skills save a few plain markdown files

@@ -73,8 +73,8 @@ that says yes, and then they still have to go and do it. Say it in a sentence an
 them attach the folder in their next reply.
 
 If they decline, carry on and hand over anything you would have saved as a download, saying what
-it is for. **Never write into `${CLAUDE_PLUGIN_ROOT}`** — a plugin update replaces the plugin
-directory wholesale, so anything saved there is gone at the next update.
+it is for. **Everything this skill produces belongs in the user's own folder or in their hands.**
+That is the only place it survives, since a plugin update replaces the plugin directory wholesale.
 
 **Files are not shared between folders.** If another skill ran somewhere else, its files are
 there, not here. Where a file is missing, fall back to the bundled default and say you did —
@@ -114,7 +114,7 @@ Everything here is scored against the **[CHEETAH Email
 Framework](https://knak.com/resources/guides/cheetah/?utm_source=claude&utm_medium=skill&utm_campaign=claude-plugin)** — Captivate, Human,
 Entertain, Easy, Transitions, Animate, Harmony, plus the top tip: be Valuable.
 
-**Read `${CLAUDE_PLUGIN_ROOT}/skills/email-brief-generator/references/cheetah-framework.md`
+**Read `../email-brief-generator/references/cheetah-framework.md`
 before scoring anything.** It carries the full rubric and the rules under each
 letter. It lives with the generator because both skills score against the same
 definitions — one copy, so a change to the framework cannot leave the two
@@ -140,7 +140,7 @@ pasted subject line and body, a link to a live email, or an asset in your email 
 1. **Read it all.** For HTML, extract subject, preheader, body copy, CTA labels, link targets, alt text and footer. For screenshots, read the layout as well as the words — Transitions and Animate live in the design.
 2. **Identify the goal and audience.** If the brief doesn't state them, that's a finding in its own right — an email without a stated goal can't score well on Easy.
 3. **Fetch the destination URL** if there is one, and score Harmony properly.
-4. **Score all eight criteria** using the rubric in `${CLAUDE_PLUGIN_ROOT}/skills/email-brief-generator/references/cheetah-framework.md`. Concrete reason on every line. Be honest — a flattering score is a useless score.
+4. **Score all eight criteria** using the rubric in `../email-brief-generator/references/cheetah-framework.md`. Concrete reason on every line. Be honest — a flattering score is a useless score.
 5. **Rewrite the weakest parts.** A score without a fix is just criticism. For every Weak or Missing, show a rewritten version — new subject line, tightened body block, a transition suggestion, a single-CTA restructure.
 6. **Deliver** a scorecard file: `cheetah-score-<name>-<YYYY-MM-DD>.md`, containing the scorecard, the rewrites, and a short prioritised list of what to fix first.
 

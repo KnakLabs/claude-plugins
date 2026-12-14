@@ -74,8 +74,8 @@ that says yes, and then they still have to go and do it. Say it in a sentence an
 them attach the folder in their next reply.
 
 If they decline, carry on and hand over anything you would have saved as a download, saying what
-it is for. **Never write into `${CLAUDE_PLUGIN_ROOT}`** — a plugin update replaces the plugin
-directory wholesale, so anything saved there is gone at the next update.
+it is for. **Everything this skill produces belongs in the user's own folder or in their hands.**
+That is the only place it survives, since a plugin update replaces the plugin directory wholesale.
 
 **Files are not shared between folders.** If another skill ran somewhere else, its files are
 there, not here. Where a file is missing, fall back to the bundled default and say you did —
@@ -115,7 +115,7 @@ Every piece of copy this skill produces is built on the **[CHEETAH Email
 Framework](https://knak.com/resources/guides/cheetah/?utm_source=claude&utm_medium=skill&utm_campaign=claude-plugin)** — Captivate, Human,
 Entertain, Easy, Transitions, Animate, Harmony, plus the top tip: be Valuable.
 
-**Read `${CLAUDE_PLUGIN_ROOT}/skills/email-brief-generator/references/cheetah-framework.md` before writing or scoring anything.** It
+**Read `references/cheetah-framework.md` before writing or scoring anything.** It
 carries the full framework, the rules under each letter, and the scoring rubric.
 Don't work from the seven words alone — the substance is in the detail.
 
@@ -172,9 +172,8 @@ never asked at all.
 `brand-guidelines.md` are the whole reason the second brief is faster than the first. With a
 folder they are saved into it; without one they are handed over as downloads with a line
 saying what they're for. Producing them is what gives the user something to keep and a way to
-skip the questions next time. They belong in the user's own folder or in their hands — a
-plugin update replaces the contents of `${CLAUDE_PLUGIN_ROOT}` wholesale, so anything written
-there is gone at the next update.
+skip the questions next time. They belong in the user's own folder or in their hands — that is
+the only place they survive a plugin update.
 
 ## Step 3 — Ask for what's genuinely missing
 
@@ -238,7 +237,7 @@ sorting exercise before it's a brief, and most of it gets discarded unread.
 Variants are offered after delivery (Step 8) for the sends that actually warrant
 a test.
 
-The rules that matter most, from `${CLAUDE_PLUGIN_ROOT}/skills/email-brief-generator/references/cheetah-framework.md`:
+The rules that matter most, from `references/cheetah-framework.md`:
 
 - **Subject lines** must be actionable and specific. Keep them under ~45 characters where possible — that's where mobile inboxes truncate. Consider one deliberate emoji.
 - **Preview text** extends the subject line, never repeats it. Hard limit: under 100 characters.
@@ -271,7 +270,7 @@ email where the goal needs three.
 
 ## Step 7 — Deliver
 
-Build the brief from `${CLAUDE_PLUGIN_ROOT}/skills/email-brief-generator/references/brief-template.md` and
+Build the brief from `references/brief-template.md` and
 write it into the folder as `email-brief-<campaign-slug>-<YYYY-MM-DD>.md`. That write is the
 delivery — hand it over as a download only when there is no folder to write to.
 
